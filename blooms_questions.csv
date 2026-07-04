@@ -1,0 +1,257 @@
+question,bloom_level
+Define machine learning,Remember
+List the main components of a computer system,Remember
+Define neural networks,Remember
+Identify the parts of a neuron,Remember
+State the purpose of a learning rate,Remember
+Recall the uses of classification algorithms,Remember
+Define data mining,Remember
+List common activation functions,Remember
+Name three types of machine learning,Remember
+Identify examples of supervised learning,Remember
+State the meaning of overfitting,Remember
+Recall what a dataset is,Remember
+Define gradient descent,Remember
+List ensemble learning algorithms,Remember
+Identify types of evaluation metrics,Remember
+Define regularization,Remember
+List the steps in the ML pipeline,Remember
+State the purpose of train-test split,Remember
+Define cross-validation,Remember
+List examples of loss functions,Remember
+Recall what a feature vector is,Remember
+Define binary classification,Remember
+Identify common neural network layers,Remember
+Define accuracy score,Remember
+List types of clustering,Remember
+Define true positive rate,Remember
+Define false negative rate,Remember
+Recall the definition of entropy in ML,Remember
+Define deep learning,Remember
+Identify examples of unsupervised learning,Remember
+State what dimensionality reduction means,Remember
+List types of neural networks,Remember
+Define logistic regression,Remember
+Identify the purpose of softmax,Remember
+State the definition of reinforcement learning,Remember
+Recall the elements of a decision tree,Remember
+Define pruning in machine learning,Remember
+List examples of distance metrics,Remember
+Define support vector machines,Remember
+Identify gradient boosting algorithms,Remember
+Define perceptron,Remember
+State the purpose of hidden layers,Remember
+List types of optimization algorithms,Remember
+Define variance in ML,Remember
+Identify the term "epoch",Remember
+State what hyperparameters are,Remember
+Define data normalization,Remember
+Recall the definition of “bias” in ML,Remember
+
+Explain supervised learning,Understand
+Explain unsupervised learning,Understand
+Describe the purpose of activation functions,Understand
+Explain how neural networks learn,Understand
+Summarize the main idea of backpropagation,Understand
+Describe overfitting with an example,Understand
+Explain the concept of bias–variance tradeoff,Understand
+Interpret a confusion matrix,Understand
+Explain how k-means clustering works,Understand
+Describe how decision trees split data,Understand
+Explain gradient descent in simple terms,Understand
+Describe regularization in ML,Understand
+Explain the role of feature scaling,Understand
+Summarize how a neural network is trained,Understand
+Describe what cross-validation achieves,Understand
+Explain how SVM separates classes,Understand
+Explain the purpose of dropout layers,Understand
+Describe how ensemble methods work,Understand
+Explain the concept of epochs and iterations,Understand
+Interpret classification reports,Understand
+Explain the importance of choosing good features,Understand
+Describe how PCA reduces dimensions,Understand
+Explain the meaning of loss functions,Understand
+Explain how models generalize,Understand
+Describe the idea of transfer learning,Understand
+Explain data augmentation,Understand
+Describe gradient boosting in simple terms,Understand
+Explain how clustering algorithms group data,Understand
+Explain the purpose of activation functions,Understand
+Describe the purpose of batch normalization,Understand
+Explain the role of weights and biases,Understand
+Summarize the idea of supervised labeling,Understand
+Interpret ROC curves,Understand
+Explain the difference between metrics,Understand
+Summarize how neural networks improve with iterations,Understand
+Explain the purpose of regularization techniques,Understand
+Describe the role of training data,Understand
+Explain the meaning of prediction probability,Understand
+Explain ensemble voting,Understand
+Summarize how ML algorithms learn patterns,Understand
+Explain the importance of evaluation metrics,Understand
+Describe decision boundaries,Understand
+Interpret the meaning of true positives,Understand
+Explain how ML solves classification,Understand
+Summarize key points of reinforcement learning,Understand
+Explain the importance of validation data,Understand
+Describe what optimization does,Understand
+Explain the meaning of algorithm performance,Understand
+Interpret the purpose of hyperparameters,Understand
+
+Apply normalization to a given dataset,Apply
+Use logistic regression to classify data,Apply
+Train a decision tree on a small dataset,Apply
+Apply PCA to reduce dimensionality,Apply
+Use k-means to cluster sample points,Apply
+Build a simple neural network model,Apply
+Train an SVM classifier,Apply
+Implement gradient descent manually,Apply
+Apply TF-IDF to convert text into vectors,Apply
+Use cross-validation to evaluate a model,Apply
+Apply bagging to reduce variance,Apply
+Train a k-NN classifier,Apply
+Use data augmentation on images,Apply
+Implement a perceptron classifier,Apply
+Apply MinMax scaling to features,Apply
+Train an LSTM for text classification,Apply
+Apply label encoding to categorical data,Apply
+Use a decision tree to classify animals,Apply
+Apply dropout to prevent overfitting,Apply
+Implement a simple ANN,Apply
+Train a model using batch gradient descent,Apply
+Perform feature engineering on given data,Apply
+Apply SMOTE to balance the dataset,Apply
+Use random forests to improve accuracy,Apply
+Train a clustering model,Apply
+Apply noise reduction on audio signals,Apply
+Train a CNN for image classification,Apply
+Use feature selection to improve the model,Apply
+Apply polynomial regression,Apply
+Train a perceptron with custom data,Apply
+Apply correlation analysis,Apply
+Train a classifier using TF-IDF vectors,Apply
+Use ensemble methods for better accuracy,Apply
+Apply early stopping during training,Apply
+Implement normalization and scaling,Apply
+Train a neural network on tabular data,Apply
+Use batch normalization in a model,Apply
+Apply logistic regression to predict outcomes,Apply
+Use k-fold validation effectively,Apply
+Apply stacking ensemble learning,Apply
+Train a linear regression model,Apply
+Apply ridge regression to avoid overfitting,Apply
+Use categorical encoding on raw data,Apply
+Train a text classification model,Apply
+Apply dropout and batch normalization,Apply
+Use transfer learning to classify images,Apply
+Apply model evaluation on test data,Apply
+Train a time-series forecasting model,Apply
+Use hyperparameter tuning techniques,Apply
+
+Compare supervised and unsupervised learning,Analyze
+Differentiate between regression and classification,Analyze
+Analyze the impact of hyperparameters on model performance,Analyze
+Compare decision trees and random forests,Analyze
+Analyze how regularization affects bias-variance,Analyze
+Contrast SVM and logistic regression,Analyze
+Analyze model performance using confusion matrix results,Analyze
+Differentiate clustering from classification,Analyze
+Compare CNN and RNN architectures,Analyze
+Analyze why overfitting occurs,Analyze
+Compare feature selection and extraction,Analyze
+Analyze the complexity of various ML algorithms,Analyze
+Compare dropout and batch normalization,Analyze
+Analyze gradient-based optimization methods,Analyze
+Compare the effect of different activation functions,Analyze
+Analyze the impact of dataset size on performance,Analyze
+Differentiate between shallow and deep networks,Analyze
+Compare precision and recall,Analyze
+Analyze differences between L1 and L2 regularization,Analyze
+Compare ensemble models with base models,Analyze
+Analyze model errors and misclassifications,Analyze
+Differentiate reinforcement learning from supervised learning,Analyze
+Compare ROC and PR curves,Analyze
+Analyze why class imbalance harms models,Analyze
+Compare methods for handling missing values,Analyze
+Analyze neural network convergence challenges,Analyze
+Compare SGD and batch gradient descent,Analyze
+Analyze why normalization helps training,Analyze
+Differentiate linear and nonlinear classifiers,Analyze
+Compare CNN filters at different layers,Analyze
+Analyze decision boundaries,Analyze
+Compare dropout with early stopping,Analyze
+Analyze the importance of feature engineering,Analyze
+Contrast PCA and t-SNE,Analyze
+Analyze time complexity of ML algorithms,Analyze
+Compare learning curves for different models,Analyze
+Differentiate semantic and statistical models,Analyze
+Analyze differences in recurrent architectures,Analyze
+Compare similarity and distance metrics,Analyze
+Analyze how noise influences model accuracy,Analyze
+Compare model performance across datasets,Analyze
+Analyze effects of tuning learning rate,Analyze
+Compare tree-based and linear models,Analyze
+Analyze the usefulness of ensemble averaging,Analyze
+Compare n-gram vs word-embedding models,Analyze
+Analyze how data distribution affects ML,Analyze
+Compare regularization strength outcomes,Analyze
+Analyze the effect of feature scaling options,Analyze
+
+Justify the need for dropout in neural networks,Evaluate
+Evaluate the performance of two classifiers,Evaluate
+Critique the effectiveness of decision trees,Evaluate
+Judge the reliability of ML predictions,Evaluate
+Assess the strengths of ensemble learning,Evaluate
+Defend the use of regularization,Evaluate
+Evaluate the importance of hyperparameter tuning,Evaluate
+Critique a poorly performing classifier,Evaluate
+Assess different activation functions,Evaluate
+Evaluate clustering performance,Evaluate
+Judge when to use transfer learning,Evaluate
+Assess the fairness of a model,Evaluate
+Evaluate ROC curves for model quality,Evaluate
+Judge whether a model is overfitting,Evaluate
+Critique model selection choices,Evaluate
+Assess cross-validation effectiveness,Evaluate
+Evaluate the robustness of neural networks,Evaluate
+Judge the pros and cons of data augmentation,Evaluate
+Evaluate various optimization techniques,Evaluate
+Critique the use of dropout layers,Evaluate
+Assess class imbalance handling methods,Evaluate
+Evaluate time-series model performance,Evaluate
+Judge the quality of training data,Evaluate
+Evaluate the need for additional features,Evaluate
+Critique a model’s generalization capability,Evaluate
+Evaluate performance using confusion matrix,Evaluate
+Assess the need for deeper layers,Evaluate
+Evaluate different similarity metrics,Evaluate
+Judge whether a dataset is representative,Evaluate
+Critique the ML pipeline design,Evaluate
+Evaluate the usefulness of regularization,Evaluate
+Assess advantages of CNN over RNN,Evaluate
+Judge how well clustering matches structure,Evaluate
+Critique selection of distance metrics,Evaluate
+Evaluate classifier threshold selection,Evaluate
+Assess performance using multiple metrics,Evaluate
+Judge reliability of probability outputs,Evaluate
+Evaluate tradeoffs in model complexity,Evaluate
+Assess the effect of hyperparameters,Evaluate
+Evaluate the benefit of ensemble stacking,Evaluate
+Judge the need for additional preprocessing,Evaluate
+Critique model documentation quality,Evaluate
+Evaluate correlation between features,Evaluate
+Assess feature importance rankings,Evaluate
+Judge whether PCA is appropriate,Evaluate
+Evaluate choice of training duration,Evaluate
+Assess quality of generated text outputs,Evaluate
+Evaluate limitations of ANN models,Evaluate
+Critique interpretability of decision trees,Evaluate
+
+Design an intelligent chatbot,Create
+Develop a neural network model for classification,Create
+Construct a regression model from scratch,Create
+Design a recommendation system,Create
+Develop an image classifier using CNN,Create
+Create a model to predict stock prices,Create
+Design a speech recognition system,Create
+Create your own loss function,Create
